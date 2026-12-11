@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aakash and Sayali//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aakash-sayali-wedding-20270118@invite
+DTSTAMP:20261209T120000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Aakash & Sayali's Wedding
+LOCATION:Tuli Grand Imperial\, Nagpur
+DESCRIPTION:Shrimanti Pujan 10:00 am · Band Baaja Baraat 3:00 pm · Varmaala & Vows 5:00 pm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aakash & Sayali's Wedding is tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aakash-sayali-reception-20270122@invite
+DTSTAMP:20261209T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Aakash & Sayali's Reception
+LOCATION:Courtyard by Marriott\, Raipur
+DESCRIPTION:Reception and Gala Dinner\, 7:00 pm onwards
+END:VEVENT
+END:VCALENDAR
